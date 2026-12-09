@@ -12,7 +12,7 @@ body {
             rgba(3, 8, 20, 0.48),
             rgba(3, 8, 20, 0.62)
         ),
-        url("images/LoviraNews.jpg");
+        url("LoviraNews.jpg");
 
     background-size: cover;
     background-position: center top;
