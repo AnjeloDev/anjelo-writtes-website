@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+        content="width=device-width,initial-scale=1.0">
+        <title>Anjelo Writtes</title>
+        <style>
+            *{margin: 0;
+                padding: 0;
+                box-sizing: border-box;}
+
+        body {font-family: Georgia,serif;}
+        .navbar {background: linear-gradient(
+            110deg,
+            #080B12 0%,
+            #101B32 55%,
+            #172747 100%
+        );
+    
+        display: flex;
+    align-items: center;
+justify-content: space-between;
+padding: 20px 6%;
+border-bottom: 1px solid #e2d8c5;
+position: relative;
+z-index: 100;}
+
+.brand {display: flex;
+align-items: center;
+gap: 18px;}
+
+.brand-name {
+    width: 190px;
+    height: auto;
+    display: block;
+    
+}
+
+.logo {color: #b08a45;
+font-size: 36px;
+font-weight: normal;
+font-family: Georgia,serif;}
+
+.divider{height: 38px;
+width: 1px;
+background-color: #b08a45;}
+
+/* HAMBURGER - GOLD LIKE PHOTO B */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #c5a36a;
+    font-size: 32px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 5px 10px;
+}
+
+.brand h2 {font-size: 16px;
+letter-spacing: 3px;
+color: #29251f;
+font-weight: normal;}
+
+.nav-links {display: flex;
+align-items: center;
+gap: 30px;
+list-style: none;
+margin: 0;
+padding: 0;}
+
+.nav-links a{text-decoration: none;
+color: #ffffff;
+font-weight: 600;
+font-size: 14px;
+letter-spacing: 0.5px;
+transition: color 0.3s ease;}
+
+.nav-links a:hover{color: #b08a45;}
+
+.social-links {display: flex;
+gap: 18px;
+align-items: center;}
+
+.social-links a {text-decoration: none;
+color: #8c713e;
+font-size: 12px;
+letter-spacing: 1px;
+transition: color 0.3s ease,transform 0.3s ease;
+}
+
+.social-links a svg{
+    width: 20px;
+    height: 20px;
+    display: block;
+}
+
+.social-links a:hover {color: #b08a45;
+transform: translateY(-2px);}
+
+.hero {
+    width: 100%;
+    aspect-ratio: 1650 / 900;
+    min-height: 0;
+
+    background-image: url("images/herobanner.jpg");
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+    position: relative;
+}
+.hero h1 {font-size:clamp(36px, 6vw, 64px);
+letter-spacing: 6px;
+font-weight: normal;
+color: #f5f0e6;
+font-family: Georgia,serif;
+line-height: 1.2;
+margin-bottom: 15px;
+animation: fadeIn 1.2s ease;}
+
+.hero p{font-size: clamp(14px, 2vw, 18px);
+letter-spacing: 2px;
+color: #d0c4ae;
+margin-top: 10px;
+margin-bottom: 0;
+line-height: 1.8;
+animation: fadeIn 1.2s ease 0.3s both;}
+
+.hero-button {display: inline-flex;
+    align-items: center;
+    justify-content: center;
+margin-top: 35px;
+padding:16px 20px;
+background-color:white;
+color: #000000;
+text-decoration: none;
+letter-spacing: 1px;
+font-size: 12px;
+transition: all 0.3s ease ;
+animation:fadeIn 1.2s ease 0.6s both;
+border: 1px solid #e5e5e5;
+text-transform: uppercase;
+font-weight: 600;
+cursor: pointer;
+border-radius: 999px;}
+
+.hero-button:hover {background-color: #808080;
+transform: scale(1.03);
+color: #ffffff;}
+
+.hero-content {
+    position: absolute;
+    left: 30%;
+    top: 64%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+@keyframes fadeIn {from{
+    opacity: 0;
+    transform: translateY(15px);
+}
+to {
+    opacity: 1;
+    transform: translateY(0);
+}
+}
+    .featured {padding:30px 3%;
+    text-align: center;
+background-color: #eee7da;}
+
+
+
+.featured h2 {font-family: Georgia,serif;
+font-size:clamp(32px, 4vw, 48px) ;
+font-weight: normal;
+color: #ffffff;
+letter-spacing: 2px;
+margin-bottom: 20px;}
+
+.featured p {max-width: 650px;
+margin: 0 auto 30px;
+font-size: 16px;
+line-height: 1.8;
+color: #ffffff;}
+
+.featured a {display: inline-flex;
+    align-items: center;
+    justify-content: center;
+padding: 16px 32px;
+background: #0071e3;
+color: #ffffff;
+text-decoration: none;
+font-size: 17px;
+letter-spacing: 0px;
+transition: all 0.3s ease;
+border: none;
+border-radius: 999px;
+cursor: pointer;}
+
+.featured a:hover {background: #ffffff;
+    color: #0071e3;
+transform: scale(1.03);
+border: 1px solid #0071e3;
+}
+
+#books {padding: 100px 6%;
+background-image: url(images/bookcard.jpg);
+background-size:cover ;
+background-position: center;
+background-repeat: no-repeat;
+text-align: center;}
+
+#books h2 {font-family: Georgia,serif;
+font-size: clamp(30px, 4vw, 46px);
+font-weight: normal;
+letter-spacing: 2px;
+color: #29251f;
+margin-bottom: 45px;}
+
+.book-title-image {
+    display: block;
+    width: 350px;
+    max-width: 90%;
+    height: auto;
+    margin: 0 auto 40px;
+}
+
+.book-card {
+    background: rgba(255, 255, 255, 0.97);
+    padding: 0 0 20px;
+    width: 290px;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 30px;
+    overflow: hidden;
+    text-align: left;
+
+    box-shadow:
+        0 0 15px rgba(160, 220, 255, 0.35),
+        0 0 35px rgba(160, 220, 255, 0.25),
+        0 12px 35px rgba(0, 0, 0, 0.35);
+
+    transition: all 0.3s ease;
+}
+
+.book-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+
+.book-card:hover {transform: translateY(-5px);
+box-shadow: 0 12px 28px rgba(0, 0, 0, 0.8);}
+
+.book-card h3 {
+    font-size: 22px;
+    font-weight: 500;
+    color: #242424;
+    margin: 14px 20px 8px;
+    line-height: 1.3;
+}
+
+
+.book-card p {
+    font-size: 14px;
+    color: #777;
+    margin: 0 20px 18px;
+}
+
+
+.book-card a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 24px;
+    margin-left: 20px;
+
+    background: #171923;
+    color: #ffffff;
+    text-decoration: none;
+
+    font-size: 12px;
+    letter-spacing: 1px;
+    font-weight: 600;
+
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+.book-card:hover {
+    transform: translateY(-4px);
+    box-shadow:
+        0 0 22px rgba(160, 220, 255, 0.45),
+        0 0 45px rgba(160, 220, 255, 0.3),
+        0 15px 35px rgba(0, 0, 0, 0.35);
+}
+
+.book-card a:hover {
+    background: #303647;
+    transform: scale(1.04);
+}
+
+/* CINEMATIC ABOUT SECTION */
+#about {
+    width: 100%;
+    min-height: 600px;
+    padding: 100px 6%;
+    box-sizing: border-box;
+
+    background-color: #080b12;
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(8, 11, 18, 0.05) 0%,
+            rgba(8, 11, 18, 0.15) 45%,
+            rgba(8, 11, 18, 0.2) 100%
+        ),
+        url("images/aboutBanner.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 7%;
+}
+.about-photo {
+    width: 38%;
+    max-width: 400px;
+    flex-shrink: 0;
+}
+
+.about-photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 50%;
+
+}
+
+.about-content {
+    width: 100%;
+    max-width: 550px;
+    margin-right: 3%;
+}
+
+.about-label {
+    color: #c5a36a;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.about-content h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 5vw, 64px);
+    font-weight: normal;
+    color: #f5eee4;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.about-content p:not(.about-label) {
+    color: #e6dfd6;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+.about-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    padding: 16px 30px;
+    border: 1px solid #c5a36a;
+    border-radius: 999px;
+    color: #c5a36a;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    transition: all 0.3s ease;
+}
+
+.about-button:hover {
+    background-color: #c5a36a;
+    color: #080b12;
+}
+
+.about-button span {
+    font-size: 20px;
+}
+
+/* MOBILE ABOUT SECTION */
+@media (max-width: 600px) {
+    #about {
+        min-height: 650px;
+        padding: 60px 7%;
+        background-position: 30% center;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .about-photo {
+        width: 180px;
+        max-width: 50%;
+
+    }
+
+    
+
+    .about-content {
+        max-width: 100%;
+        margin-right: 0;
+        padding: 25px;
+        background: rgba(8, 11, 18, 0.72);
+        border-radius: 4px;
+    }
+
+    .about-content h2 {
+        font-size: 38px;
+    }
+
+    .about-content p:not(.about-label) {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .about-button {
+        padding: 13px 22px;
+        font-size: 11px;
+    }
+}
+#news {padding: 100px 6%;
+background-color: #f8f5ef;
+text-align: center;}
+
+#news {
+    padding: 100px 6%;
+    background-image: url("images/newsBackground.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+}
+
+#news h2 {font-family: Georgia, serif;
+font-size:clamp(30px, 4vw, 46px) ;
+font-weight: normal;
+color: #29251f;
+margin-bottom: 40px;}
+
+.news-card {background-color: #ffffff;
+padding: 25px;
+border: 1px solid #e8dfd0;
+border-radius:40px ;
+text-align: left;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.news-card:hover {transform: translateY(-5px);
+box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+footer {padding: clamp(45px, 7vw, 60px)6%;
+background-color: #24201b;
+color: #f5f0e6;
+text-align: center;
+border-top: 1px solid #51483c;}
+
+footer h2 {font-family: Georgia, serif;
+font-size: 24px;
+font-weight: normal;
+letter-spacing: 3px;
+margin-bottom: 20px;}
+
+footer a {color: #d0c4ae;
+text-decoration: none;
+font-size: 13px;
+letter-spacing: 1px;
+transition: color 0.3s ease;}
+
+footer a:hover {color: #b08a45;}
+
+footer p {font-size: 12px;
+color: #a99d8b;
+letter-spacing: 0.5px;
+margin-top: 30px;
+border-top: 1px solid #51483c;
+padding-top: 20px;}
+
+.footer-links {display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 25px;}
+
+.carousel-slide {
+    display: block;
+    grid-area: 1 / 1;
+    width: 100%;
+    min-height: 280px;
+    box-sizing: border-box;
+    border-radius: 14px;
+    overflow: hidden;
+    padding: 30px 20px;
+    text-align: center;
+    opacity: 0;
+    transform: translateX(100%);
+    transition:transform 0.7s ease,opacity 0.7s ease;
+    pointer-events: none;
+}
+
+.carousel-slide.active {
+    opacity: 1;
+    transform: translateX(0);
+    pointer-events: auto;
+}
+
+.carousel-slide.exit-left {
+    opacity: 0;
+    transform: translateX(-100%);
+}
+    
+
+.carousel {
+    width: 100%;
+    max-width:none;
+    margin: 0 ;
+    min-height: 280px;
+    display: grid;
+    align-items: stretch;
+    overflow: hidden;
+}
+
+.featured-label{
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #8c713e;
+    margin-bottom: 18px;
+}
+
+.carousel-slide h2{
+    font-family: Georgia,serif;
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: normal;
+    letter-spacing: 2px;
+    color: #29251f;
+    margin-bottom: 20px;
+}
+
+.carousel-slide:nth-child(4) {
+    background-image: url("images/DPT.jpg");
+    background-size:100% 100% ;
+    background-position: center;
+    background-repeat: no-repeat;
+    ;
+}
+
+.carousel-slide:nth-child(3) {
+    background-image: url("images/COCbaneer.jpg");
+    background-size:100% 100% ;
+    background-position: center;
+    background-repeat: no-repeat;
+    ;}
+
+
+    .carousel-slide:nth-child(2) {
+    background-image: url("images/BAEbaneer.jpg");
+    background-size:100% 100% ;
+    background-position: center;
+    background-repeat: no-repeat;
+    ;}
+
+    .carousel-slide:nth-child(1) {
+    background-image: url("images/LOVIRAbanner.jpg");
+    background-size:100% 100% ;
+    background-position: center;
+    background-repeat: no-repeat;
+    ;}
+
+.carousel-slide:nth-child(4) h2 {
+    color: #ffffff;
+    text-shadow:2px 3px 6px rgba(0, 0, 0, 1);
+    
+}
+
+.carousel-slide:nth-child(3) h2 {
+                    color: #ffffff;
+                text-shadow:2px 3px 6px rgba(0, 0, 0, 1);}
+
+                    .carousel-slide:nth-child(2) h2 {
+    color: #ffffff;
+text-shadow:2px 3px 6px rgba(0, 0, 0, 1);}
+
+    .carousel-slide:nth-child(1) h2 {
+    color: #ffffff;}
+
+.carousel-slide:nth-child(4).featured-label {
+    color: #ffffff;
+    text-shadow:2px 3px 6px rgba(0, 0, 0, 1);
+    
+}
+
+
+.carousel-slide:nth-child(3).featured-label {
+    color: #ffffff;
+    text-shadow:2px 3px 6px rgba(0, 0, 0, 1);
+    
+}
+
+.carousel-slide:nth-child(2).featured-label {
+    color: #ffffff;
+    text-shadow:2px 3px 6px rgba(0, 0, 0, 1);
+    
+}
+
+
+.carousel-slide:nth-child(1).featured-label {
+    color: #ffffff;
+    text-shadow:2px 3px 6px rgba(0, 0, 0, 1);
+    
+}
+
+.carousel-slide:nth-child(4).featured-description {
+    color: #ffffff;
+    text-shadow:2px 3px 6px rgba(0, 0, 0, 1);
+    
+} 
+
+
+.carousel-slide:nth-child(3).featured-description {
+    color: #ffffff;
+    text-shadow:2px 3px 6px rgba(0, 0, 0, 1);
+    
+} 
+
+
+.carousel-slide:nth-child(2).featured-description {
+    color: #ffffff;
+    text-shadow:2px 3px 6px rgba(0, 0, 0, 1);
+    
+} 
+
+
+.carousel-slide:nth-child(1).featured-description {
+    color: #ffffff;
+    text-shadow:2px 3px 6px rgba(0, 0, 0, 1);
+    
+} 
+
+
+.carousel-slide .featured-description {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #ffffff
+    ;
+    text-shadow:2px 3px 6px rgba(0, 0, 0, 1);
+}
+
+@keyframes slideFade {
+    from{
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to{opacity: 1;
+    transform: translateY(0);}
+}
+
+footer .social-links {display: flex;
+justify-content: center;
+align-items: center;
+gap: 22px;
+margin-top: 25px;}
+
+@keyframes menuDrop {
+    from{
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+html {scroll-behavior: smooth;}
+
+*{box-sizing: border-box;}
+
+body {margin: 0;
+font-family: Arial,sans-serif;
+color: #29251f;
+overflow-x: hidden;
+min-width: 320px;
+line-height: 1.6;}
+
+
+img {max-width: 100%;
+height: auto;
+display: block;
+
+}
+
+
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+
+a:focus-visible{outline: 2px solid #b08a45;
+outline-offset: 4px;}
+
+@media (prefers-reduced-motion:reduce){
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms!important;
+        transition-duration: 0.01ms!important;
+        scroll-behavior: auto!important;
+    }
+}
+
+@media (max-width:600px) {
+    .featured,
+    #books,
+    #about,
+    #news {
+        padding: 60px 5%;
+
+    }
+}
+@media (max-width:600px){
+    .book-card p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+}
+
+@media (max-width:600px){
+    footer {
+        padding: 45px 5%;
+    }
+}
+
+@media (max-width:600px){
+    .hero{
+        min-height: 70vh
+        ;
+    }
+    .hero h1 {
+        letter-spacing: 3px;
+    }
+
+    .hero p {
+        letter-spacing: 1px;
+        line-height: 1.7;
+    }
+
+    .hero-button {
+    font-size: 11px;
+    padding: 10px 20px;
+}
+}
+
+@media (max-width:768px) {
+    .book-grid {
+        grid-template-columns: repeat(2,1fr);
+        gap: 20px;
+    }
+}
+
+@media(max-width:480px) {
+    .book-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px){
+    .menu-toggle {
+        display: block;
+        color: #c5a36a;
+        background: none;
+        border: none;
+        font-size: 32px;
+    
+    }
+
+    
+    .nav-links,
+    .social-links {
+        display: none;
+    }
+    .nav-links.active{
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 100%;
+        background: linear-gradient(
+    110deg,
+    #080B12 0%,
+    #101B32 55%,
+    #172747 100%
+);
+        padding: 20px;
+        gap: 22px;
+        z-index: 99;
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+        border-top: 1px solid #e2d8c5;
+        animation: menuDrop 0.3s ease;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .nav-links a{
+        font-size: 15px;
+        display: block;
+        padding: 5px 10px;
+    }
+
+    .nav-links a:hover {
+        color: #b08a45;
+    }
+
+    .nav-links li{
+        text-align: center;
+
+
+    }
+
+
+}
+
+/* MOBILE HERO */
+@media (max-width: 600px) {
+
+    .hero {
+        width: 100%;
+        aspect-ratio: 9 / 16;
+        min-height: 0;
+
+        background-image: url("images/mobilefriendlyFACE.jpg");
+        background-size: 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        position: relative;
+    }
+
+    .hero-content {
+    position: absolute;
+    left: 50%;
+    top: 62%;
+    width: 90%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    text-align: center;
+}
+
+}
+
+
+
+.about-image{
+    width: 100%;
+    min-height: 420px;
+    background-color: #eee8dc;
+}
+
+
+/* MOBILE CAROUSEL BANNERS */
+@media (max-width: 600px) {
+
+    .carousel {
+        width: 100%;
+        aspect-ratio: 4 / 5;
+        min-height: 0;
+    }
+
+    .carousel-slide {
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        box-sizing: border-box;
+        background-size: 100% 100% !important;
+        background-position: center !important;
+        background-repeat: no-repeat !important;
+    }
+
+    .carousel-slide:nth-child(1) {
+        background-image: url("images/LOViraW.jpg");
+    }
+
+    .carousel-slide:nth-child(2) {
+        background-image: url("images/BAeCover.jpg");
+    }
+
+    .carousel-slide:nth-child(3) {
+        background-image: url("images/CURse.jpg");
+    }
+
+    .carousel-slide:nth-child(4) {
+        background-image: url("images/DESERt.jpg");
+    }
+
+}
+.
+
+
+        </style>
+    </head>
+    <body>
+        <nav class="navbar">
+            <div class="brand">
+    <div class="logo">A></div>
+    <div class="divider"></div>
+
+    <img src="images/anjelo-writtes-logo-transparent.png"
+         alt="Anjelo Writtes"
+         class="brand-name">
+</div>
+            <button class="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false">&#9776;</button>
+
+            <ul class="nav-links" id="navMenu">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#books">Books</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#news">News</a></li>
+    <li>
+    <a href="https://www.facebook.com/share/1A15JkXCYU/"
+       target="_blank"
+       rel="noopener noreferrer">Contact</a>
+</li>
+</ul>
+
+            <div class="social-links">
+
+    <!-- Facebook -->
+    <a href="https://www.facebook.com/share/1A15JkXCYU/"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Facebook">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="12" fill="#1877F2"/>
+            <path fill="#ffffff" d="M13.6 20v-7.1H16l.4-2.8h-2.8V8.3c0-.8.2-1.3 1.4-1.3h1.5V4.5c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v1.7H7.8v2.8h2.5V20z"/>
+        </svg>
+    </a>
+
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/anjelo.fd0?bqrl=MWFoZXg1MDc5NmIzZQ=="
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <defs>
+                <linearGradient id="instagramGradient" x1="2" y1="22" x2="22" y2="2">
+                    <stop offset="0%" stop-color="#FFB13D"/>
+                    <stop offset="50%" stop-color="#E1306C"/>
+                    <stop offset="100%" stop-color="#833AB4"/>
+                </linearGradient>
+            </defs>
+            <rect x="3" y="3" width="18" height="18" rx="5"
+                  stroke="url(#instagramGradient)" stroke-width="2"/>
+            <circle cx="12" cy="12" r="4"
+                    stroke="url(#instagramGradient)" stroke-width="2"/>
+            <circle cx="17.5" cy="6.8" r="1.2" fill="#E1306C"/>
+        </svg>
+    </a>
+
+    <!-- TikTok -->
+    <a href="https://www.tiktok.com/@anjelo.wattpad?_r=1&_t=ZS-9ByewiPQfB7"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="TikTok">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M14 3v11.1a4 4 0 1 1-3-3.9"
+                  stroke="#25F4EE" stroke-width="3"
+                  stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M15.5 4c.5 2.5 2 4 4.5 4.5"
+                  stroke="#FE2C55" stroke-width="3"
+                  stroke-linecap="round"/>
+            <path d="M14 3v11.1a4 4 0 1 1-3-3.9M15.5 4c.5 2.5 2 4 4.5 4.5"
+                  stroke="#111111" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </a>
+
+</div>
+        </nav>
+
+        <section class="hero">
+    <div class="hero-content">
+        <a href="#books" class="hero-button">EXPLORE MY BOOKS</a>
+    </div>
+</section>
+
+        <section class="featured">
+            <div class="carousel">
+                <div class="carousel-slide active">
+                <p class="featured-label">FEATURED NOVEL</p>
+                <h2>LOVIRA</h2>
+                <p class="featured-description">
+                    A story of love,mystery,and the secrets hidden beyond reality.
+                </p>
+                <a href="LOVIRA.html"
+                class="featured-button">DISCOVER THE BOOK</a>
+            </div>
+
+            
+                <div class="carousel-slide">
+                <p class="featured-label">FEATURED NOVEL</p>
+                <h2>BAE</h2>
+                <p class="featured-description">
+                    A historical mystery filled with adventure, romance, and secrets.
+                </p>
+                <a href="BAE.html"
+                class="featured-button">DISCOVER THE BOOK</a>
+                </div>
+            
+
+            
+                <div class="carousel-slide">
+                <p class="featured-label">FEATURED NOVEL</p>
+                <h2>CURSE OF THE CHORUS</h2>
+                <p class="featured-description">
+                    When a dream becomes fame, could success become a curse?
+                </p>
+                <a href="CURSE.html"
+                class="featured-button">DISCOVER THE BOOK</a>
+                </div>
+            
+            
+
+
+                <div class="carousel-slide">
+                    
+                <p class="featured-label">FEATURED NOVEL</p>
+                <h2>THE DESERT KEPT HIM</h2>
+                <p class="featured-description">
+                    Three years in the Desert. One extraordinary friendship.
+                </p>
+                <a href="DESERT.html"
+                class="featured-button">DISCOVER THE BOOK</a>
+                </div>
+
+
+        </section>
+
+        <section class="books" id="books">
+            <div class="books-heading">
+    <img src="images/bookscoloection.png"
+         alt="The Collection — My Books"
+         class="books-title-image">
+</div>
+            <div class="book-grid">
+                <div class="book-card">
+                    <img src="images/lovira.jpg"
+                    alt="LOVIRA book cover">
+                <h3>LOVIRA</h3>
+                <p>Paranormal Romance, mystery</p>
+                <a href="LOVIRA.html">Explore Book</a>
+            </div>
+        
+
+            <div class="book-card">
+                <img src="images/bae.jpg"
+                alt="BAE book cover">
+<h3>BAE</h3>
+<p>Historical Romance, Adventure</p>
+<a href="BAE.html">Explore Book</a>
+
+
+
+            </div>
+<div class="book-card">
+    <img src="images/curse-of-the-chorus.jpg"
+    alt="CURSE OF THE CHORUS book cover">
+<h3>CURSE OF THE CHORUS</h3>
+<p>Psychological, musical</p>
+<a href="CURSE.html">Explore Book</a>
+</div>
+
+<div class="book-card">
+    <img src="images/the-desert-kept-him.jpg"
+    alt="THE DESERT KEPT HIM book cover">
+<h3>THE DESERT KEPT HIM</h3>
+<p>Adventure, drama</p>
+<a href="DESERT.html">Explore Book</a>
+</div>
+
+            </div>
+
+
+        </section>
+<section class="about" id="about">
+
+    <div class="about-photo">
+        <img src="images/authorPHOTO.png" alt="Anjelo Writtes">
+    </div>
+
+    <div class="about-content">
+        <p class="about-label">THE AUTHOR</p>
+
+        <h2>About Anjelo</h2>
+
+        <p>
+            Anjelo Writtes is an author of romance, mystery,
+            adventure, drama, and supernatural fiction.
+            Through his stories, he explores emotions,
+            secrets, relationships, and the unexpected.
+        </p>
+
+        <a href="about.html" class="about-button">
+            MORE ABOUT THE AUTHOR <span>→</span>
+        </a>
+    </div>
+
+</section>
+
+
+
+</section>
+
+<section class="news"id="news">
+    <div class="news-heading">
+    <img src="images/Newssection.jpg"
+         alt="FROM THE AUTHOR — Latest News"
+         class="news-title-image">
+</div>
+
+    <div class="news-grid">
+
+        <div class="news-card">
+            <p class="news-date">BOOK NEWS</p>
+            <h3>Discover My Latest Stories</h3>
+            <p>Explore updates about my books,new releases, and upcoming projects.</p>
+            <a href="LoviraNews.html">Read More</a>
+        </div>
+
+        <div class="news-card">
+            <p class="news-date">AUTHOR UPDATES</p>
+            <h3>Behind the stories</h3>
+            <p>Follow my journey as i write new stories and bring characters to life.</p>
+            <a href="InsideStories.html">Read More</a>
+        </div>
+
+        <div class="news-card">
+            <p class="news-date">ANNOUNCEMENTS</p>
+            <h3>What is Coming Next?</h3>
+            <p>Stay updated with announcements, promotions, and future releases.</p>
+            <a href="Announcements.html">Read More</a>
+    </div>
+    </div>
+</section>
+
+
+
+
+        </section>
+
+        <footer class="footer">
+<div class="footer-brand">
+    <h2>ANJELO WRITTES</h2>
+    <p>Stories that stay with you.</p>
+</div>
+<div class="footer-links">
+    <a href="#home">Home</a>
+    <a href="#books">Books</a>
+        <a href="#about">About</a>
+            <a href="#news">News</a>
+                <a href="#contact">Contact</a>
+</div>
+
+<div class="footer-socials">
+    <a href="https://www.facebook.com/share/1A15JkXCYU/" target="_blank" rel="noopener noreferrer">Facebook</a>
+
+    <a href="https://www.instagram.com/anjelo.fd0?bqrl=MWFoZXg1MDc5NmIzZQ==" target="_blank" rel="noopener noreferrer">Instagram</a>
+
+    <a href="https://www.tiktok.com/@anjelo.wattpad?_r=1&_t=ZS-9ByewiPQfB7" target="_blank" rel="noopener noreferrer">TikTok</a>
+</div>
+
+<p class="copyright">
+    © 2026 Anjelo Writtes. All rights reserved.
+</p>
+        </footer>
+
+        <script>
+            const menuButton=
+            document.querySelector(".menu-toggle");
+
+            const navMenu=
+            document.querySelector("#navMenu");
+
+            menuButton.addEventListener("click",function(){
+                navMenu.classList.toggle("active");
+
+                const isOpen=
+                navMenu.classList.contains("active");
+
+                menuButton.setAttribute("aria-expanded", isOpen);
+
+            });
+                
+                navMenu.querySelectorAll("a").forEach(function(link){
+                    link.addEventListener("click",function(){
+
+                        navMenu.classList.remove("active");
+                        menuButton.setAttribute("aria-expanded","false");
+                    });
+                });
+
+                document.addEventListener("keydown",function(event){
+                    if(event.key==="Escape"){
+                        navMenu.classList.remove("active");
+
+                        menuButton.setAttribute("aria-expanded","false");
+                    }
+                });
+            
+                const slides=
+                document.querySelectorAll(".carousel-slide");
+                let currentSlide = 0;
+
+                function showNextSlide(){
+                    const previousSlide=
+                    slides[currentSlide];
+
+                    previousSlide.classList.remove("active");
+                    previousSlide.classList.add("exit-left");
+                    currentSlide=(currentSlide+1)%
+                    slides.length;
+
+
+
+                    slides[currentSlide].classList.add("active");
+                
+                setTimeout(() => {
+                    
+                
+                    previousSlide.classList.remove("exit-left");
+                },700);
+            }
+
+            setInterval(showNextSlide,3000);
+        
+                    
+            
+        </script>
+        
+    </body>
+</html>

@@ -1,0 +1,189 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #050b18;
+    background-image:
+        linear-gradient(
+            rgba(3, 8, 20, 0.55),
+            rgba(3, 8, 20, 0.65)
+        ),
+        url("images/INsideSTories.jpg");
+
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: #ffffff;
+    font-family: Georgia, serif;
+}
+
+.stories-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 90px 7%;
+}
+
+.stories-header {
+    max-width: 900px;
+    margin: 0 auto 75px;
+    text-align: center;
+}
+
+.stories-label {
+    color: #c5a36a;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.stories-header h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    font-weight: normal;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.stories-intro {
+    color: #d9deea;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.story-section {
+    max-width: 900px;
+    margin: 0 auto 90px;
+}
+
+.story-section h2 {
+    color: #ffffff;
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.story-section h3 {
+    font-size: 23px;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+.story-text p {
+    font-size: 18px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+/* Individual novel colours */
+
+.lovira-story .story-text,
+.lovira-story h3 {
+    color: #e8c65a;
+}
+
+.bae-story .story-text,
+.bae-story h3 {
+    color: #e9b9c8;
+}
+
+.curse-story .story-text,
+.curse-story h3 {
+    color: #54c9f5;
+}
+
+.desert-story .story-text,
+.desert-story h3 {
+    color: #b98a5b;
+}
+
+@media (max-width: 768px) {
+
+    .stories-page {
+        padding: 70px 6%;
+    }
+
+    .stories-header {
+        margin-bottom: 60px;
+    }
+
+    .stories-intro {
+        font-size: 16px;
+    }
+
+    .story-section {
+        margin-bottom: 70px;
+    }
+
+    .story-section h2 {
+        font-size: 30px;
+    }
+
+    .story-section h3 {
+        font-size: 20px;
+    }
+
+    .story-text p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    body {
+    background-size: 100% auto;
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-color: #050b18;
+}
+
+    .stories-page {
+        padding: 55px 7%;
+    }
+
+    .stories-header h1 {
+        font-size: 40px;
+    }
+
+    .story-section h2 {
+        font-size: 27px;
+    }
+
+    .story-text p {
+        font-size: 15px;
+        line-height: 1.75;
+    }
+
+}
+
+.back-home {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 26px;
+
+    border: 1px solid #c5a36a;
+    border-radius: 999px;
+
+    color: #c5a36a;
+    text-decoration: none;
+
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+
+    transition: all 0.3s ease;
+}
+
+.back-home:hover {
+    background-color: #c5a36a;
+    color: #080b12;
+}

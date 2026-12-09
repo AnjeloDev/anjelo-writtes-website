@@ -1,0 +1,355 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   }
+
+   body {
+    font-family: Georgia,serif;
+    background: linear-gradient(
+    115deg,
+    #101E38 0%,
+    #0B1221 48%,
+    #050608 100%
+);
+    color: #ffffff;
+   }
+
+   .book-page {
+    min-height: 100vw;
+    padding: 70px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   }
+
+   .book-showcase {
+    width: 100%;
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    align-items: center;
+    gap: 80px;
+   }
+
+   .book-cover {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   }
+
+   .book-cover img {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    display: block;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.5);
+    transition: transform 0.4s ease;
+    border-radius: 40px;
+   }
+.book-cover img:hover {transform:translateY(-6px);}
+
+.book-label {
+    color: #c5a46d;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.book-details h1{
+    font-size: clamp(42px,6vw, 76px);
+    font-weight: normal;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.book-details h2 {
+    font-size: 26px;
+    font-weight: normal;
+    line-height: 1.5;
+    color: #e8dfd0;
+    margin-bottom: 25px;
+    max-width: 600px;
+    
+}
+
+.book-description {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #bcbcbc;
+    max-width: 600px;
+    margin-bottom: 35px;
+}
+
+.book-quote {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-style: italic;
+    line-height: 1.8;
+    color: #c5a46d;
+    margin-bottom: 30px;
+    max-width: 550px;
+}
+
+.get-copy {
+    display: inline-block;
+    padding: 16px 75px;
+    text-decoration: none;
+    background-color: #ffffff;
+    color: #171717;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    text-align: center;
+    border-radius: 999px;
+    border: 1.5px solid #4f4f4f;
+    cursor: pointer;
+    letter-spacing: 0px;
+    text-transform: none;
+    transition: all 0.3s ease;
+
+
+}
+
+.get-copy:hover {
+    background-color: #4f4f4f;
+    color: #ffffff;
+    border: 1.5px solid #4f4f4f;
+
+}
+
+.navbar {
+    background: linear-gradient(
+        110deg,
+        #080B12 0%,
+        #101B32 55%,
+        #172747 100%
+    );
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 6%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    position: relative;
+    z-index: 100;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.brand-name {
+    width: 190px;
+    height: auto;
+    display: block;
+}
+
+.logo {
+    color: #b08a45;
+    font-size: 36px;
+    font-weight: normal;
+    font-family: Georgia, serif;
+}
+
+.divider {
+    height: 38px;
+    width: 1px;
+    background-color: #b08a45;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #b08a45;
+}
+
+.social-links {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}
+
+.social-links a {
+    transition: transform 0.3s ease;
+}
+
+.social-links a svg {
+    width: 20px;
+    height: 20px;
+    display: block;
+}
+
+.social-links a:hover {
+    transform: translateY(-2px);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 28px;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.menu-toggle:hover {
+    color: #b08a45;
+    transform: scale(1.1);
+}
+
+@media (max-width: 600px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links,
+    .social-links {
+        display: none;
+    }
+
+    .nav-links.active {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 100%;
+        background: linear-gradient(
+            110deg,
+            #080B12 0%,
+            #101B32 55%,
+            #172747 100%
+        );
+        padding: 20px;
+        gap: 18px;
+        z-index: 99;
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+        align-items: flex-start;
+    }
+
+    .nav-links a {
+        font-size: 15px;
+        display: block;
+        padding: 5px 10px;
+    }
+}
+    .nav-links a:hover {
+        color: #b08a45;
+    }
+
+    .nav-links li{
+        text-align: center;
+
+
+    }
+
+
+}
+
+.navbar h2 {
+    color: #39342c;
+}
+
+
+@media (max-width: 768px) {
+    .book-page {
+        padding: 50px 6%;
+    }
+
+    .book-showcase {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .book-cover img {
+        max-width: 300px;
+    }
+
+    .book-details {
+        text-align: center;
+    }
+
+    .book-details h2,
+    .book-description,
+    .book-quote {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+.previous-book,
+.next-book {
+    display: inline-block;
+    margin-left: 25px;
+    padding: 15px 28px;
+    border: 1px solid #c5a36a;
+    color: #c5a36a;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: 0.3s ease;
+}
+
+.previous-book:hover,
+.next-book:hover {
+    background: #c5a36a;
+    color: #080b12;
+}
+
+.book-actions {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: nowrap;
+    margin-top: 25px;
+}
+
+.book-actions .get-copy,
+.book-actions .previous-book,
+.book-actions .next-book {
+    margin: 0;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+    .book-actions {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .book-actions a {
+        max-width: 100%;
+        white-space: normal;
+        text-align: center;
+        margin: 0;
+    }
+
+    .book-actions .get-copy {
+        padding: 14px 35px;
+    }
+}

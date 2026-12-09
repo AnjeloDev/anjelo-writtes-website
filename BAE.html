@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width,
+initial-scale=1.0">
+
+<title> BAE - Anjelo Writtes </title>
+
+<link rel="stylesheet" href="bae.css">
+</head>
+<body>
+<header class="book-header">
+    <nav class="navbar">
+    <div class="brand">
+        <div class="logo">A&gt;</div>
+        <div class="divider"></div>
+        <img src="images/anjelo-writtes-logo-transparent.png"
+             alt="Anjelo Writtes"
+             class="brand-name">
+    </div>
+
+    <button class="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false">&#9776;</button>
+
+    <ul class="nav-links" id="navMenu">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#books">Books</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#news">News</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+
+    <div class="social-links">
+        <a href="https://www.facebook.com/share/1A15JkXCYU/"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="12" fill="#1877F2"/>
+                <path fill="#fff" d="M13.6 20v-7.1H16l.4-2.8h-2.8V8.3c0-.8.2-1.3 1.4-1.3h1.5V4.5c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v1.7H7.8v2.8h2.5V20z"/>
+            </svg>
+        </a>
+
+        <a href="https://www.instagram.com/anjelo.fd0?bqrl=MWFoZXg1MDc5NmIzZQ=="
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <defs>
+                    <linearGradient id="instagramGradient" x1="2" y1="22" x2="22" y2="2">
+                        <stop offset="0%" stop-color="#FFB13D"/>
+                        <stop offset="50%" stop-color="#E1306C"/>
+                        <stop offset="100%" stop-color="#833AB4"/>
+                    </linearGradient>
+                </defs>
+                <rect x="3" y="3" width="18" height="18" rx="5" stroke="url(#instagramGradient)" stroke-width="2"/>
+                <circle cx="12" cy="12" r="4" stroke="url(#instagramGradient)" stroke-width="2"/>
+                <circle cx="17.5" cy="6.8" r="1.2" fill="#E1306C"/>
+            </svg>
+        </a>
+
+        <a href="https://www.tiktok.com/@anjelo.wattpad?_r=1&_t=ZS-9ByewiPQfB7"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M14 3v11.1a4 4 0 1 1-3-3.9" stroke="#25F4EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M15.5 4c.5 2.5 2 4 4.5 4.5" stroke="#FE2C55" stroke-width="3" stroke-linecap="round"/>
+                <path d="M14 3v11.1a4 4 0 1 1-3-3.9M15.5 4c.5 2.5 2 4 4.5 4.5" stroke="#111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </a>
+    </div>
+</nav>
+</header>
+
+</header>
+<main class="book-page">
+    <section class="book-showcase">
+        <div class="book-cover">
+            <img src="images/bae.jpg"
+            alt="BAE novel cover">
+        </div>
+        <div class="book-details">
+            <p class="book-label">AVAILABLE NOW</p>
+            <h1>BAE</h1>
+            <h2>What if one discovery could change the course of history—and two lives forever?</h2>
+            <blockquote class="book-quote">
+                "SOME SECRETS SHOULD NEVER BE UNEARTHED. SOME HEARTS WERE NEVER MEANT TO STAY APART."
+            </blockquote>
+            <p class="book-description">
+                Discover BAE, where love, history, and danger collide.
+
+                In 1899, in the coastal city of Livington, Tanya Vincent faces a future she never chose—a forced marriage and a life controlled by her ruthless father.
+
+But Tanya has dreams of her own. Drawn to the mysteries beneath the waves, she discovers an ancient artifact that leads her toward a forgotten legacy and a mysterious sanctuary hidden deep within the forest.
+
+Her path soon crosses with Frewin Rodrigo, a young lighthouse keeper whose own ambitions have shaped his life. When a runaway bride enters his quiet world, an unexpected attraction begins to grow.
+
+But love is only the beginning of their troubles. Powerful enemies, a ruthless treasure hunter, and a dangerous secret buried in history threaten everything they hold dear.
+
+As love, ambition, and the past collide, Tanya and Frewin must decide how much they are willing to risk for the dreams they refuse to abandon.
+
+Because some discoveries change history. Others change lives.
+
+            </p>
+             <div class="book-actions">
+
+    <a href="https://a.co/d/0cw9YmDQ"
+       class="get-copy"
+       target="_blank"
+       rel="noopener noreferrer">
+        GET YOUR COPY
+    </a>
+
+    <a href="LOVIRA.html" class="previous-book">
+        ← PREVIOUS: LOVIRA
+    </a>
+
+    <a href="CURSE.html" class="next-book">
+        NEXT: CURSE OF THE CHORUS →
+    </a>
+
+</div>
+    </section>
+</main>
+
+<script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const navMenu = document.querySelector("#navMenu");
+
+    menuButton.addEventListener("click", function() {
+        navMenu.classList.toggle("active");
+
+        const isOpen = navMenu.classList.contains("active");
+
+        menuButton.setAttribute("aria-expanded", isOpen);
+    });
+
+    navMenu.querySelectorAll("a").forEach(function(link) {
+        link.addEventListener("click", function() {
+            navMenu.classList.remove("active");
+            menuButton.setAttribute("aria-expanded", "false");
+        });
+    });
+
+    document.addEventListener("keydown", function(event) {
+        if (event.key === "Escape") {
+            navMenu.classList.remove("active");
+            menuButton.setAttribute("aria-expanded", "false");
+        }
+    });
+</script>
+</body>
+
+
+</html>
