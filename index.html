@@ -534,6 +534,15 @@ gap: 25px;}
     opacity: 0;
     transform: translateX(-100%);
 }
+
+.carousel-slide.exit-right {
+    opacity: 0;
+    transform: translateX(100%);
+}
+
+.carousel-slide.enter-left {
+    transform: translateX(-100%);
+}
     
 
 .carousel {
@@ -1246,31 +1255,96 @@ outline-offset: 4px;}
                     }
                 });
             
-                const slides=
-                document.querySelectorAll(".carousel-slide");
-                let currentSlide = 0;
+                const slides = document.querySelectorAll(".carousel-slide");
+const carousel = document.querySelector(".carousel");
 
-                function showNextSlide(){
-                    const previousSlide=
-                    slides[currentSlide];
+let currentSlide = 0;
+let autoSlideTimer;
+let startX = 0;
+let isDragging = false;
+let hasMoved = false;
 
-                    previousSlide.classList.remove("active");
-                    previousSlide.classList.add("exit-left");
-                    currentSlide=(currentSlide+1)%
-                    slides.length;
+function showSlide(direction) {
+    const previousSlide = slides[currentSlide];
 
+    previousSlide.classList.remove("active");
 
+    if (direction === "next") {
+        previousSlide.classList.add("exit-left");
+        currentSlide = (currentSlide + 1) % slides.length;
+    } else {
+        previousSlide.classList.add("exit-right");
+        currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+        slides[currentSlide].classList.add("enter-left");
+    }
 
-                    slides[currentSlide].classList.add("active");
-                
-                setTimeout(() => {
-                    
-                
-                    previousSlide.classList.remove("exit-left");
-                },700);
-            }
+    const nextSlide = slides[currentSlide];
 
-            setInterval(showNextSlide,3000);
+    requestAnimationFrame(() => {
+        nextSlide.classList.add("active");
+        nextSlide.classList.remove("enter-left");
+    });
+
+    setTimeout(() => {
+        previousSlide.classList.remove("exit-left", "exit-right");
+    }, 700);
+}
+
+function showNextSlide() {
+    showSlide("next");
+}
+
+function showPreviousSlide() {
+    showSlide("previous");
+}
+
+function startAutoSlide() {
+    clearTimeout(autoSlideTimer);
+
+    autoSlideTimer = setTimeout(() => {
+        showNextSlide();
+        startAutoSlide();
+    }, 3000);
+}
+
+carousel.addEventListener("pointerdown", function(event) {
+    startX = event.clientX;
+    isDragging = true;
+    hasMoved = false;
+});
+
+carousel.addEventListener("pointerup", function(event) {
+    if (!isDragging) return;
+
+    const difference = event.clientX - startX;
+    isDragging = false;
+
+    if (Math.abs(difference) > 50) {
+        hasMoved = true;
+
+        if (difference < 0) {
+            showNextSlide();
+        } else {
+            showPreviousSlide();
+        }
+
+        startAutoSlide();
+    }
+});
+
+carousel.addEventListener("pointercancel", function() {
+    isDragging = false;
+});
+
+carousel.addEventListener("click", function(event) {
+    if (hasMoved) {
+        event.preventDefault();
+        event.stopPropagation();
+        hasMoved = false;
+    }
+}, true);
+
+startAutoSlide();
         
                     
             
